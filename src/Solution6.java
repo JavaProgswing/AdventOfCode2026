@@ -37,7 +37,6 @@ public class Solution6 extends Solution {
         }
 
         int ans = -1;
-
         while(!q.isEmpty()) {
             int u = q.poll();
             ans = u;
